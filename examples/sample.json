@@ -1,0 +1,22 @@
+{
+  "budget": 100,
+  "estimated_cost": 70,
+  "hours_available": 10,
+  "hours_required": 8,
+  "claims": [
+    {
+      "claim": "A prototype can run locally",
+      "critical": true,
+      "status": "unknown",
+      "source": "",
+      "rationale": "Needs a local test"
+    },
+    {
+      "claim": "Customers will pay",
+      "critical": true,
+      "status": "unknown",
+      "source": "",
+      "rationale": "Needs interviews"
+    }
+  ]
+}
